@@ -5,8 +5,8 @@ const loadingText = document.getElementById('loadingText');
 const mangaContainer = document.getElementById('mangaContainer');
 
 const imagesToLoad = [
-    'assets/img/P1.png', 'assets/img/P2.png', 'assets/img/P3.png', 'assets/img/P4.png', 'assets/img/P5.png',
-    'assets/img/P6.png', 'assets/img/P7.png', 'assets/img/P8.png', 'assets/img/P9.png'
+    'assets/img/P1.webp', 'assets/img/P2.webp', 'assets/img/P3.webp', 'assets/img/P4.webp', 'assets/img/P5.webp',
+    'assets/img/P6.webp', 'assets/img/P7.webp', 'assets/img/P8.webp', 'assets/img/P9.webp'
 ];
 
 let loadedCount = 0;
