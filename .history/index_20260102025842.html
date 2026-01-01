@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>世界との対話へ - AETS | 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-stripes">
+            <div class="loading-stripe"></div>
+            <div class="loading-stripe"></div>
+            <div class="loading-stripe"></div>
+            <div class="loading-stripe"></div>
+            <div class="loading-stripe"></div>
+            <div class="loading-stripe"></div>
+        </div>
+        <div class="loading-content">
+            <h1 class="loading-title">LOADING</h1>
+            <div class="loading-bar-container">
+                <div class="loading-bar" id="loadingBar"></div>
+            </div>
+            <p class="loading-text" id="loadingText">PREPARING...</p>
+        </div>
+    </div>
+
+    <div class="manga-container" id="mangaContainer" style="opacity: 0;">
+        <!-- P1 - ONE PIECE (中央レイアウト・表紙) -->
+        <div class="manga-page page-onepiece layout-center active" data-page="1">
+            <div class="diagonal-stripes">
+                <div class="diagonal-stripe"></div>
+                <div class="diagonal-stripe"></div>
+                <div class="diagonal-stripe"></div>
+            </div>
+            <div class="halftone"></div>
+            <div class="speed-lines" id="speedLines1"></div>
+            <div class="concentration-lines" id="conc1"></div>
+            <div class="manga-frame"></div>
+            <div class="page-content">
+                <h2 class="page-title">2026、新たな挑戦</h2>
+                <div class="image-panel">
+                    <img src="assets/img/P1.webp" alt="Page 1" class="main-image">
+                </div>
+                <div class="text-panel">
+                    <p class="page-caption">ここから先は、誰も正解を知らない大海原</p>
+                    <p class="page-subcaption">2026 — 世界への第一歩</p>
+                </div>
+            </div>
+            <div class="page-number">01</div>
+        </div>
+
+        <!-- P2 - NARUTO (左画像・右テキスト) -->
+        <div class="manga-page page-naruto layout-split-left" data-page="2">
+            <div class="diagonal-stripes">
+                <div class="diagonal-stripe"></div>
+                <div class="diagonal-stripe"></div>
+                <div class="diagonal-stripe"></div>
+            </div>
+            <div class="halftone"></div>
+            <div class="speed-lines" id="speedLines2"></div>
+            <div class="manga-frame"></div>
+            <div class="page-content">
+                <div class="image-panel">
+                    <img src="assets/img/P2.webp" alt="Page 2" class="main-image">
+                </div>
+                <div class="text-panel">
+                    <h2 class="page-title">始点は、日本の<br>研究コミュニティから</h2>
+                    <div class="speech-bubble">
+                        <p>これはただの空論ではない。<br>現場で培った技術そのものだ！</p>
+                    </div>
+                    <p class="page-caption" style="margin-top: 2rem;">
+                        思想ではなく、実装と検証を前提とする研究<br>
+                        <span class="page-subcaption">国際発信は「結果」ではなく「対話の始まり」</span>
+                    </p>
+                </div>
+            </div>
+            <div class="page-number">02</div>
+        </div>
+
+        <!-- P3 - HUNTER×HUNTER (右画像・左テキスト) -->
+        <div class="manga-page page-hunter layout-split-right" data-page="3">
+            <div class="diagonal-stripes">
+                <div class="diagonal-stripe"></div>
+                <div class="diagonal-stripe"></div>
+                <div class="diagonal-stripe"></div>
+            </div>
+            <div class="halftone"></div>
+            <div class="speed-lines" id="speedLines3"></div>
+            <div class="concentration-lines" id="conc3"></div>
+            <div class="manga-frame"></div>
+            <div class="page-content">
+                <div class="image-panel">
+                    <img src="assets/img/P3.webp" alt="Page 3" class="main-image">
+                </div>
+                <div class="text-panel">
+                    <h2 class="page-title">いまのAIは、<br>誰のものか</h2>
+                    <p class="page-caption">
+                        全員が参加できる仕組みに見えて、<br>最初からふるいにかけられている
+                    </p>
+                    <p class="page-subcaption">
+                        巨大GPU、特定プラットフォーム、英語前提という構造<br>
+                        技術の進歩と利用の裾野が乖離している
+                    </p>
+                </div>
+            </div>
+            <div class="page-number">03</div>
+        </div>
+
+        <!-- P4 - DEATH NOTE (中央レイアウト) -->
+        <div class="manga-page page-deathnote layout-center" data-page="4">
+            <div class="diagonal-stripes">
+                <div class="diagonal-stripe"></div>
+                <div class="diagonal-stripe"></div>
+            </div>
+            <div class="halftone"></div>
+            <div class="speed-lines" id="speedLines4"></div>
+            <div class="manga-frame"></div>
+            <div class="page-content">
+                <h2 class="page-title">賢さが資本になった世界</h2>
+                <div class="image-panel">
+                    <img src="assets/img/P4.webp" alt="Page 4" class="main-image">
+                </div>
+                <div class="text-panel">
+                    <p class="page-caption">
+                        賢さを独占した瞬間、それは道具じゃなくなる
+                    </p>
+                    <p class="page-subcaption">
+                        性能競争が資本競争と直結し、再現性・検証可能性が失われつつある<br>
+                        これは思想ではなく、構造上の課題だ
+                    </p>
+                </div>
+            </div>
+            <div class="page-number">04</div>
+        </div>
+
+        <!-- P5 - Dr.STONE (左画像・右テキスト) -->
+        <div class="manga-page page-drstone layout-split-left" data-page="5">
+            <div class="diagonal-stripes">
+                <div class="diagonal-stripe"></div>
+                <div class="diagonal-stripe"></div>
+                <div class="diagonal-stripe"></div>
+            </div>
+            <div class="halftone"></div>
+            <div class="speed-lines" id="speedLines5"></div>
+            <div class="manga-frame"></div>
+            <div class="page-content">
+                <div class="image-panel">
+                    <img src="assets/img/P5.webp" alt="Page 5" class="main-image">
+                </div>
+                <div class="text-panel">
+                    <h2 class="page-title">別の道はある</h2>
+                    <div class="speech-bubble">
+                        <p>10億％、設計で解決する！</p>
+                    </div>
+                    <p class="page-caption" style="margin-top: 2rem;">
+                        力技ではなく設計で解決する
+                    </p>
+                    <p class="page-subcaption">
+                        世界的な資源枯渇に「効率」で挑む、<br>
+                        ハードウェアとソフトウェアの協調設計
+                    </p>
+                </div>
+            </div>
+            <div class="page-number">05</div>
+        </div>
+
+        <!-- P6 - BLEACH (右画像・左テキスト) -->
+        <div class="manga-page page-bleach layout-split-right" data-page="6">
+            <div class="diagonal-stripes">
+                <div class="diagonal-stripe"></div>
+                <div class="diagonal-stripe"></div>
+                <div class="diagonal-stripe"></div>
+            </div>
+            <div class="halftone"></div>
+            <div class="speed-lines" id="speedLines6"></div>
+            <div class="manga-frame"></div>
+            <div class="page-content">
+                <div class="image-panel">
+                    <img src="assets/img/P6.webp" alt="Page 6" class="main-image">
+                </div>
+                <div class="text-panel">
+                    <h2 class="page-title">日本語は<br>翻訳対象ではない</h2>
+                    <p class="page-caption">
+                        言葉が違えば、世界の構造も違う
+                    </p>
+                    <p class="page-subcaption">
+                        日本語は英語の派生ではなく、独立した思考体系<br>
+                        省略・文脈・敬意 — 日本語を前提に設計・評価する必要がある
+                    </p>
+                </div>
+            </div>
+            <div class="page-number">06</div>
+        </div>
+
+        <!-- P7 - 約束のネバーランド (中央レイアウト) -->
+        <div class="manga-page page-neverland layout-center" data-page="7">
+            <div class="diagonal-stripes">
+                <div class="diagonal-stripe"></div>
+                <div class="diagonal-stripe"></div>
+            </div>
+            <div class="halftone"></div>
+            <div class="speed-lines" id="speedLines7"></div>
+            <div class="manga-frame"></div>
+            <div class="page-content">
+                <h2 class="page-title">評価できなければ<br>民主化ではない</h2>
+                <div class="image-panel">
+                    <img src="assets/img/P7.webp" alt="Page 7" class="main-image">
+                </div>
+                <div class="text-panel">
+                    <p class="page-caption">
+                        測られているのに、測り方をキミは知らない。
+                    </p>
+                    <p class="page-subcaption">
+                        ブラックボックス評価の限界<br>
+                        再現性・説明可能性を重視した評価が必要
+                    </p>
+                </div>
+            </div>
+            <div class="page-number">07</div>
+        </div>
+
+        <!-- P8 - SLAM DUNK (左画像・右テキスト) -->
+        <div class="manga-page page-slamdunk layout-split-left" data-page="8">
+            <div class="diagonal-stripes">
+                <div class="diagonal-stripe"></div>
+                <div class="diagonal-stripe"></div>
+                <div class="diagonal-stripe"></div>
+            </div>
+            <div class="halftone"></div>
+            <div class="speed-lines" id="speedLines8"></div>
+            <div class="manga-frame"></div>
+            <div class="page-content">
+                <div class="image-panel">
+                    <img src="assets/img/P8.webp" alt="Page 8" class="main-image">
+                </div>
+                <div class="text-panel">
+                    <h2 class="page-title">「完成品」ではない</h2>
+                    <div class="speech-bubble">
+                        <p>まだ途中、だから面白い</p>
+                    </div>
+                    <p class="page-caption" style="margin-top: 2rem;">
+                        実験途上、AIそのものも発展途上
+                    </p>
+                    <p class="page-subcaption">
+                        検証・改善・議論の余地がある<br>
+                        閉じた答えではなく、開かれた問いとして…
+                    </p>
+                </div>
+            </div>
+            <div class="page-number">08</div>
+        </div>
+
+        <!-- P9 - 僕のヒーローアカデミア (中央レイアウト) -->
+        <div class="manga-page page-heroaca layout-center" data-page="9" id="finalPage">
+            <div class="diagonal-stripes">
+                <div class="diagonal-stripe"></div>
+                <div class="diagonal-stripe"></div>
+                <div class="diagonal-stripe"></div>
+            </div>
+            <div class="halftone"></div>
+            <div class="speed-lines" id="speedLines9"></div>
+            <div class="concentration-lines" id="conc9"></div>
+            <div class="manga-frame"></div>
+            <div class="page-content">
+                <h2 class="page-title">世界との対話へ</h2>
+                <div class="image-panel">
+                    <img src="assets/img/P9.webp" alt="Page 9" class="main-image">
+                </div>
+                <div class="text-panel">
+                    <p class="page-caption">
+                        一人で世界は変られない。だから、一緒に。
+                    </p>
+                    <p class="page-subcaption">
+                        研究・実装・評価を横断し、立場や国境を越えた協働へ
+                    </p>
+                    <p class="page-subcaption" style="margin-top: 0.5rem;">
+                        <a class="external-link" href="https://zenodo.org/records/16535944" target="_blank" rel="noopener">📄 論文を読む (Zenodo)</a>
+                    </p>
+                    <p class="page-caption" style="margin-top: 1.5rem; font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.15em;">
+                        2026 — AETS
+                    </p>
+                </div>
+            </div>
+            <div class="page-number">09</div>
+        </div>
+    </div>
+
+    <!-- Transition Overlay -->
+    <div class="transition-overlay" id="transitionOverlay">
+        <div class="flashback-layer" id="flashbackLayer">
+            <div class="flashback-parallax">
+                <div class="parallax-stripe"></div>
+                <div class="parallax-stripe"></div>
+                <div class="parallax-stripe"></div>
+                <div class="parallax-stripe"></div>
+                <div class="parallax-stripe"></div>
+                <div class="parallax-stripe"></div>
+                <div class="parallax-stripe"></div>
+                <div class="parallax-stripe"></div>
+            </div>
+            <div class="flashback-title" id="flashbackTitle"></div>
+        </div>
+        <div class="white-flash" id="whiteFlash"></div>
+        <div class="falling-screen" id="fallingScreen">
+            <div class="impact-concentration" id="impactConcentration"></div>
+            <div class="falling-content">
+                <h1 class="final-title">世界との対話へ</h1>
+                <p class="final-subtitle">together we advance_</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="scroll-hint" id="scrollHint">
+        <span class="scroll-hint-text">SCROLL</span>
+        <div class="scroll-hint-arrow"></div>
+    </div>
+
+    <div class="page-indicator">
+        <span id="currentPage">1</span> / 9
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -832,6 +832,105 @@ body.shake { animation: shake 0.3s ease-out; }
     100% { opacity: 0; }
 }
 
+/* ========== MANGA BUTTON ========== */
+.manga-button-wrapper {
+    display: inline-block;
+}
+
+.manga-button {
+    position: relative;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0.8rem 2rem;
+    font-family: 'Kilgore', 'Noto Sans JP', sans-serif;
+    font-weight: 700;
+    text-decoration: none;
+    color: var(--black);
+    background: var(--yellow);
+    border: 4px solid var(--black);
+    clip-path: polygon(8% 0, 100% 0, 100% 75%, 92% 100%, 0 100%, 0 25%);
+    box-shadow: 6px 6px 0 var(--black);
+    transform: skewX(-3deg) rotate(-1deg);
+    transition: all 0.15s cubic-bezier(0.34, 1.56, 0.64, 1);
+    overflow: hidden;
+    cursor: pointer;
+    z-index: 1;
+}
+
+.manga-button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+    transition: left 0.4s ease;
+}
+
+.manga-button:hover::before {
+    left: 150%;
+}
+
+.manga-button:hover {
+    transform: skewX(-3deg) rotate(-1deg) translateY(-3px) scale(1.05);
+    box-shadow: 8px 10px 0 var(--black);
+    background: var(--orange);
+    color: var(--white);
+}
+
+.manga-button:active {
+    transform: skewX(-3deg) rotate(-1deg) translateY(2px);
+    box-shadow: 2px 2px 0 var(--black);
+}
+
+.manga-button-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: radial-gradient(circle, var(--black) 1px, transparent 1px);
+    background-size: 6px 6px;
+    opacity: 0.08;
+    pointer-events: none;
+}
+
+.manga-button-text {
+    position: relative;
+    font-size: clamp(0.9rem, 2vw, 1.1rem);
+    letter-spacing: 0.05em;
+    text-shadow: 1px 1px 0 rgba(255,255,255,0.5);
+    z-index: 2;
+}
+
+.manga-button-sub {
+    position: relative;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    opacity: 0.7;
+    margin-top: 0.15rem;
+    z-index: 2;
+}
+
+.manga-page.active .manga-button {
+    animation: buttonPop 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) 0.6s both;
+}
+
+@keyframes buttonPop {
+    0% {
+        opacity: 0;
+        transform: skewX(-3deg) rotate(-1deg) scale(0.5) translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: skewX(-3deg) rotate(-1deg) scale(1) translateY(0);
+    }
+}
+
 @media (max-width: 768px) {
     .layout-split-left .page-content,
     .layout-split-right .page-content {
